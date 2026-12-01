@@ -1,0 +1,10 @@
+.superpowers/
+/vendor/
+/config/config.php
+/storage/**
+!/storage/**/
+!/storage/**/.gitkeep
+/claves/**
+!/claves/**/
+!/claves/**/.gitkeep
+/.phpunit.result.cache

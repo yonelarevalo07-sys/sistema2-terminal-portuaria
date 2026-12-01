@@ -1,0 +1,12 @@
+Verificación del paso 0.5 en el navegador integrado - 10/11/2026
+
+1. Inicio de sesión del Administrador: panel visible con 11 usuarios, 11 roles, 5 navieras, 8 buques y 300 contenedores.
+2. El menú de desarrollo muestra Módulo de ejemplo.
+3. GET /ejemplo muestra el estado vacío.
+4. Crear registro abre /ejemplo/nuevo con campos Nombre y Orden.
+5. Se ingresó Pendiente de revisión, orden 1, y se guardó desde el formulario.
+6. La navegación terminó en /ejemplo/1 y mostró el nombre, ID 1 y orden 1.
+7. Volver al listado mostró la fila creada con enlace Ver detalle.
+8. Captura guardada en Web_ejemplo.png (entregada junto al ZIP).
+
+No se modificaron las contraseñas ni los permisos del usuario. El registro es un dato de demostración del catálogo pedagógico, no un movimiento portuario.

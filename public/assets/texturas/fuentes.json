@@ -1,0 +1,74 @@
+[
+  {
+    "asset": "asphalt_02",
+    "map": "Diffuse",
+    "file": "asphalt_02_diff_1k.jpg",
+    "bytes": 731707,
+    "md5": "fa19772d4817754c3efab708c651f5a8",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/asphalt_02/asphalt_02_diff_1k.jpg"
+  },
+  {
+    "asset": "asphalt_02",
+    "map": "nor_gl",
+    "file": "asphalt_02_nor_gl_1k.jpg",
+    "bytes": 1240122,
+    "md5": "338da8de636ea36133170578cac82e8e",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/asphalt_02/asphalt_02_nor_gl_1k.jpg"
+  },
+  {
+    "asset": "asphalt_02",
+    "map": "Rough",
+    "file": "asphalt_02_rough_1k.jpg",
+    "bytes": 544032,
+    "md5": "ec80a2929797c1b3ffc121c4f665585a",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/asphalt_02/asphalt_02_rough_1k.jpg"
+  },
+  {
+    "asset": "concrete_floor_02",
+    "map": "Diffuse",
+    "file": "concrete_floor_02_diff_1k.jpg",
+    "bytes": 776097,
+    "md5": "1cfee53d2f82fa59726ab7ae6a2e8c09",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_floor_02/concrete_floor_02_diff_1k.jpg"
+  },
+  {
+    "asset": "concrete_floor_02",
+    "map": "nor_gl",
+    "file": "concrete_floor_02_nor_gl_1k.jpg",
+    "bytes": 192757,
+    "md5": "c2065fd81f571f4e39163ea5661128fb",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_floor_02/concrete_floor_02_nor_gl_1k.jpg"
+  },
+  {
+    "asset": "concrete_floor_02",
+    "map": "Rough",
+    "file": "concrete_floor_02_rough_1k.jpg",
+    "bytes": 318550,
+    "md5": "653d60d0db1872a49138455cf31c8326",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_floor_02/concrete_floor_02_rough_1k.jpg"
+  },
+  {
+    "asset": "gravel_ground_01",
+    "map": "Diffuse",
+    "file": "gravel_ground_01_diff_1k.jpg",
+    "bytes": 954257,
+    "md5": "ee99ef89fb50cfeb198db369bb7151f0",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/gravel_ground_01/gravel_ground_01_diff_1k.jpg"
+  },
+  {
+    "asset": "gravel_ground_01",
+    "map": "nor_gl",
+    "file": "gravel_ground_01_nor_gl_1k.jpg",
+    "bytes": 1314248,
+    "md5": "8a54072ce38665da29081d57dc10cb69",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/gravel_ground_01/gravel_ground_01_nor_gl_1k.jpg"
+  },
+  {
+    "asset": "gravel_ground_01",
+    "map": "Rough",
+    "file": "gravel_ground_01_rough_1k.jpg",
+    "bytes": 379669,
+    "md5": "65bfe11a3fa71c9ac3f07ca09a4dbd88",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/gravel_ground_01/gravel_ground_01_rough_1k.jpg"
+  }
+]

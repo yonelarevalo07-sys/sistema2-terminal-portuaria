@@ -1,0 +1,9 @@
+10/11/2026 · Aplicación local http://127.0.0.1:18765 · datos ficticios.
+EIR: creación de daño grave simulado, edición precargada, cierre con observación de subsanación y detalle inmutable.
+Precinto TPBS-DEMO-0001: generado con QR SVG local, vinculado al ingreso Gate #1 de BHSU0000011.
+Verificador: payload alterado -> QR no válido. Original -> auténtico y vigente.
+Patio: liberada posición A-01-02-1.
+Gate: salida #2 GATE-7A885D9DDD registrada a 2026-11-10T13:11:56-05:00.
+M19: retiro automático por salida Gate #2; mismo QR -> auténtico, sin vigencia.
+Diseño móvil 390x844: tarjeta QR y formulario EIR con daño sin desbordamiento horizontal del documento (clientWidth=scrollWidth=375, descontando barra del navegador).
+Capturas entregadas: Web_EIR.png, Web_Precintos.png (emisión), Web_QR_verificado.png (antes de salida), Web_QR_retirado.png (después), Web_salida.png, Web_EIR_movil.png.

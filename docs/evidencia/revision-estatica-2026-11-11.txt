@@ -1,0 +1,41 @@
+ARCHIVO HISTÓRICO. Describe el ZIP original y los hallazgos previos a las correcciones.
+
+SISTEMA2 — estado guardado el 11/11/2026
+
+Este ZIP es una copia COMPLETA de la instalación local, por petición expresa del usuario.
+Incluye código, los 20 módulos, vistas, CSS, JavaScript, dependencias vendor, pruebas, documentación, configuración, claves, accesos locales, reportes, tickets, logs y base de datos.
+La base se copió con SQLite Backup y superó PRAGMA quick_check. Su copia reúne los cambios confirmados; los archivos transitorios WAL/SHM no se necesitan.
+No se aplicaron correcciones durante la última revisión. No se modificó el proyecto original para crear este ZIP.
+
+Estado del desarrollo
+- Última suite ejecutada: 485 pruebas / 1446 aserciones, sin fallos. No se volvió a ejecutar durante la revisión estática.
+- Plan aprobado obligatorio en todas las visitas: decisión del usuario; configuración local activada.
+- Jefe de operaciones consulta patio y 3D, sin escritura.
+- Una única factura M09 con servicios, almacenamiento y energía Reefer vinculados.
+- Tarifa oficial del terminal ficticio: USD 0,12/kWh, editable por Administración.
+- Filtros de fecha/visita y exportación CSV completa M17 implementados.
+- Rendimiento sintético medido con 8000 contenedores.
+- SQLCipher real y publicación siguen pospuestos.
+
+Resultado de la última revisión de código
+Se revisaron los veinte módulos, núcleo, rutas, controladores, reglas, repositorios, vistas, JavaScript, CSS, migraciones y pruebas. Ningún módulo completo sobra.
+Hallazgos todavía SIN corregir:
+1. M01: se conserva la opción exigir_plan_para_operar=0; permite desactivar la política obligatoria acordada (Repositorio.php, línea 43).
+2. M03: los límites STS=4, RTG=10, AGV=12 están repetidos en Repositorio.php y Gemelo.php.
+3. M10: facturar() y el botón "Recalcular y facturar" mantienen un camino de facturación independiente de M09. Marca el cargo Facturado sin factura_m09_id y luego impide incorporarlo a la factura unificada.
+4. M17: el controlador calcula/envía generables, pero su plantilla no utiliza ese dato.
+5. M20: candidatos() decodifica dos veces el JSON de la misma salida Gate, pese a tenerlo en $fin.
+6. Importaciones sin uso: ErrorHttp en M01/Repositorio.php; Permisos en M11/Controlador.php y M17/Controlador.php; Gate en M12/Reglas.php y M19/Reglas.php.
+7. app/vistas/login.php es una plantilla antigua sin referencias; el acceso actual usa acceso.php.
+8. tests/HumoTest.php solo contiene assertTrue(true).
+9. CSS sin referencias: .result-approved y .result-pending.
+10. app/vistas/inicio.php conserva contenido de presentación académica, conteos de pruebas y una mención de EDI como pendiente, sin exigencia explícita en los documentos.
+
+M02, M04, M05, M06, M07, M08, M09, M13, M14, M15, M16 y M18: no se identificaron funcionalidades sobrantes respecto a la documentación y los cambios autorizados. Las 70 tablas corresponden al esquema documentado.
+El módulo de ejemplo está solicitado en la documentación. Las herramientas de rendimiento corresponden a una prueba autorizada.
+
+Contexto para continuar
+Leer AGENTS.md, docs/CONTINUAR-CON-CODEX.md (sección 17), docs/DECISIONES.md y esta nota, que es posterior a esa sección.
+Los prompts originales de tres personas son referencia histórica; el usuario quiere desarrollar todo el sistema.
+La última orden sobre desarrollo fue revisar e informar SIN programar. El usuario autorizó este ZIP completo, no corregir automáticamente los hallazgos ni publicar.
+No reinicializar la base ni reemplazar registros existentes.

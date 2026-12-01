@@ -1,0 +1,13 @@
+Verificación en navegador integrado - 10/11/2026
+
+1. El menú mostró M13 PBIP / ISPS Disponible.
+2. /m13 mostró nivel vigente 1, versión 1 y tres visitas DEMO inicialmente No autorizadas.
+3. Nuevo registro abrió el formulario de control o incidente.
+4. Se seleccionó DEMO-VIS-1 · Bahía Serena 1, nivel 1, resultado Aprobado y estado Cerrado.
+5. Se guardó la descripción: Demostración académica: documentación y acceso de la visita revisados.
+6. /m13/1 mostró código PBIP-1D8BF26C20, estado Cerrado y resultado aprobado.
+7. El historial mostró crear_pbip y responsable Demo · Administrador.
+8. Al volver, DEMO-VIS-1 apareció Aprobada; DEMO-VIS-2 y DEMO-VIS-3 siguieron No autorizadas.
+9. Se guardó captura completa de la página como Web_PBIP.png.
+
+La prueba utiliza datos ficticios y no acredita seguridad de un buque real ni autoriza atraque sin batimetría.

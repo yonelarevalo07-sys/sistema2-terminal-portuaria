@@ -1,0 +1,1785 @@
+/* Bahía Serena · espacios operativos M01–M20. Estados y colores de carga conservados. */
+
+.app-layout .module-workspace {
+    --ink: #122536;
+    --muted: #526676;
+    --teal: #007f7b;
+    --line: #dce4eb;
+    color: var(--ink);
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.app-layout .module-workspace > section {
+    border-color: var(--line);
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #12253604;
+}
+
+/* Registros: lectura estable y acciones claramente separadas. */
+.app-layout .module-workspace .scroll:not(.yard-scroll) {
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    background: #fff;
+    scrollbar-color: #a7bac8 #f2f6f8;
+}
+
+.app-layout .module-workspace table:not(.yard-grid) {
+    color: #405969;
+    font-size: 13px;
+    line-height: 1.6;
+    font-variant-numeric: tabular-nums;
+}
+
+.app-layout .module-workspace table:not(.yard-grid) th {
+    padding: 13px 16px;
+    border-bottom: 1px solid var(--line);
+    background: #eef3f7;
+    color: #526676;
+    font-size: 11.5px;
+    font-weight: 750;
+    letter-spacing: .45px;
+    line-height: 1.5;
+}
+
+.app-layout .module-workspace table:not(.yard-grid) td {
+    padding: 14px 16px;
+    border-bottom-color: #e7edf2;
+    font-size: 13px;
+    line-height: 1.65;
+}
+
+.app-layout .module-workspace table:not(.yard-grid) td:first-child {
+    color: #294151;
+    font-weight: 650;
+}
+
+.app-layout .module-workspace table:not(.yard-grid) td a {
+    color: #007f7b;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.app-layout .module-workspace table:not(.yard-grid) tbody tr:nth-child(even) {
+    background: #fafcfd;
+}
+
+.app-layout .module-workspace table:not(.yard-grid) tbody tr:hover {
+    background: #f0f7f7;
+}
+
+.app-layout .module-workspace :is(.tag, .tag-warning, .neutral-badge) {
+    padding: 5px 9px;
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+/* La altura de los controles se mantiene uniforme en filtros y formularios. */
+.app-layout .module-workspace label {
+    color: #405969;
+    font-size: 13px;
+    font-weight: 650;
+    line-height: 1.6;
+}
+
+.app-layout .module-workspace :where(input:not([type="hidden"]):not([type="checkbox"]):not([type="radio"]), select, textarea) {
+    min-height: 46px;
+    padding: 11px 13px;
+    border-color: #cddae4;
+    border-radius: 8px;
+    color: #294151;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.app-layout .module-workspace :is(input, textarea)::placeholder {
+    color: #617486;
+}
+
+.app-layout .module-workspace :is(input, select, textarea):focus {
+    border-color: #168c85;
+    box-shadow: 0 0 0 3px #007f7b13;
+}
+
+.app-layout .module-workspace :is(input, select, textarea):disabled {
+    border-color: #dce4eb;
+    background: #f1f5f8;
+    color: #7b8e9d;
+}
+
+.app-layout .module-workspace textarea {
+    min-height: 124px;
+}
+
+.app-layout .module-workspace :is(button, .button-link) {
+    min-height: 44px;
+    padding: 11px 16px;
+    font-size: 13px;
+    line-height: 1.5;
+    box-shadow: 0 2px 4px #12253606;
+}
+
+.app-layout .module-workspace .pagination {
+    padding-top: 22px;
+    color: #526676;
+    font-size: 12px;
+}
+
+.app-layout .module-workspace .pagination a {
+    min-height: 38px;
+    border-color: var(--line);
+    font-size: 12px;
+}
+
+/* Título, contexto y acciones del módulo. */
+.app-layout .module-workspace .page-heading,
+.app-layout .module-workspace .page-intro {
+    align-items: center;
+    gap: 24px;
+    margin: 0 0 26px;
+    padding: 24px 26px;
+    border: 1px solid var(--line);
+    border-left: 3px solid var(--teal);
+    border-radius: 12px;
+    background: #fff;
+    box-shadow: 0 3px 12px #12253604;
+}
+
+.app-layout .module-workspace :is(.page-heading, .page-intro) > div:first-child {
+    min-width: 0;
+}
+
+.app-layout .module-workspace :is(.page-heading, .page-intro) h1 {
+    margin: 0;
+    color: var(--ink);
+    font-size: clamp(28px, 2.4vw, 32px);
+    font-weight: 750;
+    line-height: 1.2;
+    letter-spacing: -.95px;
+    overflow-wrap: anywhere;
+}
+
+.app-layout .module-workspace :is(.page-heading, .page-intro) .eyebrow {
+    margin: 0 0 9px;
+    color: var(--teal);
+    font-size: 12px;
+    font-weight: 750;
+    letter-spacing: 1.2px;
+    line-height: 1.6;
+}
+
+.app-layout .module-workspace :is(.page-heading .muted, .page-intro .lead) {
+    max-width: 770px;
+    margin: 10px 0 0;
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.75;
+}
+
+.app-layout .module-workspace :is(.page-heading, .page-intro) > :is(a, form, .form-actions) {
+    flex-shrink: 0;
+}
+
+.app-layout .module-workspace .module-code {
+    display: inline-flex;
+    align-items: center;
+    min-height: 33px;
+    padding: 7px 11px;
+    border: 1px solid #d5e4e6;
+    border-radius: 7px;
+    background: #eef6f6;
+    color: #366b70;
+    font-size: 11px;
+    font-weight: 750;
+    letter-spacing: .65px;
+    white-space: nowrap;
+}
+
+.app-layout .module-workspace :is(.section-heading, .section-actions) {
+    align-items: center;
+    gap: 18px;
+    margin-bottom: 21px;
+    padding-bottom: 17px;
+    border-bottom: 1px solid #e7edf2;
+}
+
+.app-layout .module-workspace :is(.section-heading, .section-actions) h2 {
+    margin: 0;
+    font-size: 18px;
+    letter-spacing: -.45px;
+}
+
+.app-layout .module-workspace .section-heading .eyebrow {
+    margin: 0 0 7px;
+    font-size: 11px;
+    font-weight: 750;
+    color: var(--muted);
+    letter-spacing: 1.2px;
+}
+
+/* Reglas del flujo y cifras existentes. */
+.app-layout .module-workspace .workflow-banner {
+    margin: 20px 0 24px;
+    padding: 17px 21px;
+    border: 1px solid #d4e8e6;
+    border-left: 3px solid var(--teal);
+    border-radius: 10px;
+    background: #edf7f6;
+    box-shadow: none;
+    color: #275853;
+    font-size: 14px;
+    line-height: 1.75;
+}
+
+.app-layout .module-workspace .workflow-banner > :is(b, h2) {
+    display: block;
+    margin: 0;
+    color: #214e49;
+    font-size: 14px;
+    font-weight: 750;
+    letter-spacing: -.1px;
+}
+
+.app-layout .module-workspace .workflow-banner p {
+    max-width: 1000px;
+    margin: 5px 0 0;
+    color: #54736f;
+    font-size: 14px;
+    line-height: 1.75;
+}
+
+.app-layout .module-workspace :is(.operations-stats, .marine-checks) {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    margin: 24px 0;
+}
+
+.app-layout .module-workspace :is(.operations-stats, .marine-checks) > article {
+    position: relative;
+    min-width: 0;
+    padding: 22px 23px;
+    border: 1px solid var(--line);
+    border-radius: 13px;
+    background: #fff;
+    box-shadow: 0 2px 3px #152e3b02;
+    overflow: hidden;
+}
+
+.app-layout .module-workspace .operations-stats > article::before {
+    content: '';
+    position: absolute;
+    inset: 21px auto auto 0;
+    width: 3px;
+    height: 23px;
+    border-radius: 0 3px 3px 0;
+    background: #0c8f85;
+}
+
+.app-layout .module-workspace :is(.operations-stats, .marine-checks) article > span {
+    display: block;
+    margin: 0;
+    color: #526676;
+    font-size: 13px;
+    font-weight: 650;
+    line-height: 1.6;
+}
+
+.app-layout .module-workspace .operations-stats strong {
+    display: block;
+    margin: 13px 0 10px;
+    color: var(--ink);
+    font-size: 34px;
+    font-weight: 750;
+    line-height: 1.15;
+    letter-spacing: -1.4px;
+    font-variant-numeric: tabular-nums;
+    overflow-wrap: anywhere;
+}
+
+.app-layout .module-workspace .operations-stats .time-value {
+    font-size: 25px;
+    letter-spacing: -.8px;
+    line-height: 1.4;
+}
+
+.app-layout .module-workspace .stowage-stats strong {
+    font-size: 30px;
+    letter-spacing: -.9px;
+    line-height: 1.25;
+}
+
+.app-layout .module-workspace .operations-stats small {
+    display: block;
+    color: #526676;
+    font-size: 12px;
+    line-height: 1.65;
+}
+
+.app-layout .module-workspace .operations-stats article.is-alert {
+    border-color: #efcdc6;
+    background: #fff7f5;
+}
+
+.app-layout .module-workspace .operations-stats article.is-alert::before {
+    background: #bd5544;
+}
+
+.app-layout .module-workspace .operations-stats article.is-alert strong {
+    color: #a64132;
+}
+
+.app-layout .module-workspace .operations-stats.marine-depths {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.app-layout .module-workspace .operations-stats > article:only-child {
+    grid-column: 1 / -1;
+    padding: 19px 23px;
+}
+
+.app-layout .module-workspace .marine-checks b {
+    display: block;
+    margin-top: 12px;
+    color: var(--ink);
+    font-size: 18px;
+    font-weight: 750;
+    letter-spacing: -.4px;
+    line-height: 1.5;
+}
+
+/* Formularios operativos, filtros y fichas de registro. */
+.app-layout .module-workspace .form-card {
+    max-width: none;
+}
+
+.app-layout .module-workspace .form-card > h2 {
+    padding-bottom: 17px;
+    margin-bottom: 21px;
+    border-bottom: 1px solid #edf1f4;
+    font-size: 18px;
+    letter-spacing: -.4px;
+}
+
+.app-layout .module-workspace .form-card > form {
+    max-width: 1060px;
+}
+
+.app-layout .module-workspace .form-card .muted {
+    margin-top: 0;
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.75;
+}
+
+.app-layout .module-workspace .grid-form {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 7px 22px;
+    min-width: 0;
+}
+
+.app-layout .module-workspace .grid-form > * {
+    min-width: 0;
+}
+
+.app-layout .module-workspace .grid-form > section {
+    margin: 0 0 24px;
+}
+
+.app-layout .module-workspace .grid-form > section .grid-form {
+    gap: 6px 16px;
+}
+
+.app-layout .module-workspace :is(.inline-form, .form-actions) {
+    gap: 12px;
+    align-items: end;
+    margin: 18px 0 0;
+}
+
+.app-layout .module-workspace .inline-form > label {
+    flex: 1 1 170px;
+    min-width: 0;
+}
+
+.app-layout .module-workspace .inline-form :is(input, select) {
+    margin-bottom: 0;
+}
+
+.app-layout .module-workspace .inline-form > button {
+    flex-shrink: 0;
+}
+
+.app-layout .module-workspace :is(.yard-filters, .pbip-filter, .search-form, .gate-search) {
+    min-width: 0;
+}
+
+.app-layout .module-workspace :is(.yard-filters, .pbip-filter) {
+    gap: 12px;
+}
+
+.app-layout .module-workspace .yard-filters {
+    flex-wrap: wrap;
+}
+
+.app-layout .module-workspace .yard-filters label {
+    min-width: 120px;
+}
+
+.app-layout .module-workspace .yard-filters :is(input, select),
+.app-layout .module-workspace .pbip-filter :is(input, select) {
+    margin: 7px 0 0;
+}
+
+.app-layout .module-workspace .search-form {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: end;
+    max-width: 660px;
+    gap: 9px 12px;
+    margin: 20px 0 25px;
+    padding: 17px 18px;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    background: #f4f7fa;
+}
+
+.app-layout .module-workspace .search-form input {
+    max-width: none;
+    margin: 0;
+}
+
+.app-layout .module-workspace .search-form > label,
+.app-layout .module-workspace .search-form > a {
+    grid-column: 1 / -1;
+    margin: 0;
+}
+
+.app-layout .module-workspace .search-form > a {
+    justify-self: start;
+    color: #526676;
+    font-size: 12px;
+}
+
+.app-layout .module-workspace .gate-search {
+    padding: 17px 18px;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    background: #f4f7fa;
+}
+
+.app-layout .module-workspace .gate-search > div {
+    align-items: end;
+    margin-top: 7px;
+}
+
+.app-layout .module-workspace :is(.record-detail, section > dl:not([class])) {
+    display: grid;
+    grid-template-columns: minmax(120px, .55fr) minmax(0, 1fr);
+    gap: 0;
+    margin: 12px 0 25px;
+    font-size: 14px;
+}
+
+.app-layout .module-workspace :is(.record-detail, section > dl:not([class])) > :is(dt, dd) {
+    min-width: 0;
+    margin: 0;
+    padding: 13px 0;
+    border-bottom: 1px solid #edf1f4;
+    font-size: 14px;
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+}
+
+.app-layout .module-workspace :is(.record-detail, section > dl:not([class])) > dt {
+    padding-right: 20px;
+    color: #526676;
+    font-weight: 550;
+}
+
+.app-layout .module-workspace :is(.record-detail, section > dl:not([class])) > dd {
+    color: #294151;
+    font-weight: 600;
+}
+
+.app-layout .module-workspace .registry-footnote {
+    align-items: flex-start;
+    margin: 20px 0 0;
+    padding-top: 16px;
+    border-top-color: var(--line);
+    color: #526676;
+    font-size: 12px;
+    line-height: 1.75;
+}
+
+.app-layout .module-workspace :is(.record-code, .record-type) {
+    color: #122536;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.app-layout .module-workspace .cell-secondary {
+    margin-top: 5px;
+    color: #526676;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.app-layout .module-workspace .registry-panel {
+    min-width: 0;
+}
+
+.app-layout .module-workspace .empty-state {
+    border-color: var(--line);
+    border-radius: 10px;
+    background: #f8fafb;
+    font-size: 13px;
+}
+
+/* Patio: coordenadas y estados cromáticos se conservan. */
+.app-layout .module-workspace .yard-legend {
+    gap: 13px 22px;
+    margin: 4px 0 20px;
+}
+
+.app-layout .module-workspace .yard-legend > span {
+    color: #526676;
+    font-size: 12px;
+    font-weight: 550;
+}
+
+.app-layout .module-workspace .yard-legend i {
+    width: 11px;
+    height: 11px;
+    border-radius: 3px;
+}
+
+.app-layout .module-workspace .yard-scroll {
+    max-height: 710px;
+    border-color: var(--line);
+    border-radius: 11px;
+    background: #f8fafb;
+    scrollbar-color: #b9cbd5 #f2f6f8;
+}
+
+.app-layout .module-workspace .yard-grid {
+    min-width: 1130px;
+    background: #f8fafb;
+}
+
+.app-layout .module-workspace .yard-grid :is(thead th, th:first-child) {
+    height: 43px;
+    border-color: var(--line);
+    background: #eef3f6;
+    color: #526676;
+    font-size: 12px;
+    letter-spacing: .45px;
+}
+
+.app-layout .module-workspace .yard-grid td {
+    padding: 5px;
+}
+
+.app-layout .module-workspace .yard-cell {
+    min-height: 69px;
+    padding: 8px 4px;
+    border-radius: 7px;
+    gap: 5px;
+    font-size: 11.5px;
+    font-weight: 700;
+    line-height: 1.4;
+    box-shadow: 0 1px 2px #152e3b04;
+}
+
+.app-layout .module-workspace .yard-cell small {
+    color: inherit;
+    font-size: 11px;
+    font-weight: 450;
+    opacity: .85;
+}
+
+.app-layout .module-workspace .yard-cell.free {
+    color: #748c98;
+    border-style: dashed;
+    box-shadow: none;
+}
+
+.app-layout .module-workspace .yard-cell:hover {
+    border-color: #6caaa2;
+    box-shadow: 0 3px 10px #163d4b14;
+    transform: translateY(-1px);
+}
+
+.app-layout .module-workspace .yard-cell:focus-visible {
+    outline: 3px solid #007f7b;
+    outline-offset: 2px;
+}
+
+.app-layout .module-workspace .coordinate-form {
+    gap: 16px;
+}
+
+/* Visores: escenario, herramientas y panel de inspección. */
+.app-layout .module-workspace .viewer-section {
+    padding: 24px;
+    overflow: hidden;
+}
+
+.app-layout .module-workspace .viewer-layout {
+    grid-template-columns: minmax(0, 1fr) 265px;
+    gap: 18px;
+    align-items: stretch;
+}
+
+.app-layout .module-workspace .viewer-3d {
+    height: 490px;
+    border: 1px solid #d6e1e8;
+    border-radius: 10px;
+    background: #e6eef2;
+    isolation: isolate;
+}
+
+.app-layout .module-workspace .viewer-caption {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    z-index: 2;
+    max-width: calc(100% - 30px);
+    padding: 7px 10px;
+    border: 1px solid #ffffffb3;
+    border-radius: 6px;
+    background: #ffffffd9;
+    color: #405e70;
+    font-size: 10.5px;
+    font-weight: 750;
+    letter-spacing: 1px;
+    pointer-events: none;
+    backdrop-filter: blur(8px);
+}
+
+.app-layout .module-workspace .viewer-controls {
+    position: absolute;
+    right: 14px;
+    bottom: 14px;
+    left: 14px;
+    z-index: 3;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    width: fit-content;
+    max-width: calc(100% - 28px);
+    margin: 0 auto;
+    padding: 7px;
+    border: 1px solid #ffffffc9;
+    border-radius: 10px;
+    background: #ffffffdb;
+    box-shadow: 0 4px 20px #0d26351a;
+    backdrop-filter: blur(14px);
+}
+
+.app-layout .module-workspace .viewer-controls button {
+    min-width: 38px;
+    min-height: 38px;
+    padding: 8px 11px;
+    border: 1px solid #dbe5eb;
+    border-radius: 6px;
+    background: #fff;
+    box-shadow: 0 1px 2px #152e3b05;
+    color: #405e70;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+.app-layout .module-workspace .viewer-controls button:hover,
+.app-layout .module-workspace .viewer-controls button[aria-pressed="true"] {
+    border-color: #b5d9cf;
+    background: #eaf7f2;
+    color: #18745f;
+}
+
+.app-layout .module-workspace .viewer-controls button:focus-visible {
+    outline: 3px solid #007f7b;
+    outline-offset: 2px;
+}
+
+.app-layout .module-workspace .viewer-3d.is-expanded {
+    position: fixed;
+    inset: 22px;
+    z-index: 200;
+    width: auto;
+    max-width: none;
+    height: calc(100dvh - 44px);
+    border: 1px solid #bdcdd7;
+    border-radius: 13px;
+    box-shadow: 0 0 0 100vmax #081f35c9, 0 18px 80px #071f3b45;
+}
+
+.app-layout .module-workspace .viewer-panel {
+    padding: 19px;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    background: #f8fafb;
+    box-shadow: none;
+}
+
+.app-layout .module-workspace .viewer-panel h3 {
+    margin: 0 0 13px;
+    color: #122536;
+    font-size: 15px;
+    font-weight: 750;
+    letter-spacing: .25px;
+}
+
+.app-layout .module-workspace .viewer-panel .record-detail {
+    grid-template-columns: minmax(75px, .7fr) minmax(0, 1fr);
+    margin: 0 0 24px;
+}
+
+.app-layout .module-workspace .viewer-panel .record-detail > :is(dt, dd) {
+    padding: 9px 0;
+    font-size: 13px;
+    line-height: 1.65;
+}
+
+.app-layout .module-workspace .viewer-panel .record-detail > dt {
+    padding-right: 8px;
+}
+
+.app-layout .module-workspace .viewer-panel ol {
+    max-height: 240px;
+    padding-left: 17px;
+    color: #526676;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.app-layout .module-workspace .viewer-panel ol li + li {
+    margin-top: 8px;
+}
+
+.app-layout .module-workspace .viewer-toolbar {
+    align-items: center;
+    gap: 12px 20px;
+    margin: 0 0 18px;
+    padding-bottom: 17px;
+    border-bottom: 1px solid var(--line);
+}
+
+.app-layout .module-workspace .viewer-toolbar label {
+    gap: 12px;
+    color: #526676;
+    font-size: 12px;
+}
+
+.app-layout .module-workspace .viewer-toolbar select {
+    width: auto;
+    min-width: 135px;
+    margin: 0;
+    background-color: #fff;
+}
+
+.app-layout .module-workspace :is(.viewer-status, .viewer-note, .viewer-instructions) {
+    color: #526676;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.app-layout .module-workspace .viewer-note {
+    max-width: 390px;
+}
+
+.app-layout .module-workspace .viewer-instructions {
+    margin: 16px 0 0;
+}
+
+.app-layout .module-workspace .viewer-panel :is(.type-legend, .weight-legend) {
+    gap: 10px 14px;
+    margin-top: 19px;
+    padding-top: 15px;
+    border-top: 1px solid var(--line);
+    color: #526676;
+    font-size: 12px;
+}
+
+.app-layout .module-workspace .cg-scale {
+    height: 12px;
+    border-color: #dde6eb;
+    background: #eaf0f3;
+}
+
+.app-layout .module-workspace .cg-marker {
+    top: -5px;
+    height: 20px;
+    width: 3px;
+}
+
+.app-layout .module-workspace .cg-gauge small {
+    margin-top: 8px;
+    font-size: 11px;
+}
+
+.app-layout .module-workspace .bay-bars {
+    grid-template-columns: repeat(auto-fill, minmax(235px, 1fr));
+    gap: 10px;
+}
+
+.app-layout .module-workspace .bay-bar {
+    grid-template-columns: 33px minmax(0, 1fr) auto;
+    gap: 10px;
+    padding: 13px 14px;
+    border: 1px solid #e6ecf0;
+    border-radius: 8px;
+    background: #fafcfd;
+    color: #526676;
+    font-size: 12px;
+}
+
+.app-layout .module-workspace .bay-bar i {
+    height: 7px;
+}
+
+.app-layout .module-workspace .bay-bar b {
+    white-space: nowrap;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+}
+
+.app-layout .module-workspace :is(.stability-comparison, .demo-settings) {
+    margin: 0 0 24px;
+    padding: 19px 23px;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    background: #fff;
+    color: #526676;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.app-layout .module-workspace :is(.stability-comparison, .demo-settings) > summary {
+    color: #294151;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.app-layout .module-workspace #medir-patio {
+    margin-bottom: 18px;
+}
+
+.app-layout .module-workspace .benchmark-result {
+    margin: 18px 0 0;
+    padding: 18px;
+    border: 1px solid #dce9e6;
+    background: #f0f7f5;
+    color: #42675f;
+    font-size: 12px;
+    line-height: 1.85;
+}
+
+/* Marina y seguridad: controles, manifiesto y secuencia. */
+.app-layout .module-workspace .security-level {
+    gap: 20px;
+    margin-bottom: 24px;
+    padding: 23px 25px;
+    border: 1px solid #d9e8e5;
+    background: #edf6f4;
+    box-shadow: none;
+}
+
+.app-layout .module-workspace .protection-symbol {
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    width: 48px;
+    height: 48px;
+    border: 1px solid #cee3dd;
+    border-radius: 12px;
+    background: #e1eeea;
+    color: #287c6d;
+}
+
+.app-layout .module-workspace .protection-symbol .ui-icon {
+    width: 23px;
+    height: 23px;
+}
+
+.app-layout .module-workspace .security-level .eyebrow {
+    color: #5c8b80;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+.app-layout .module-workspace .security-level h2 {
+    margin: 5px 0;
+    color: #28564b;
+    font-size: 23px;
+    font-weight: 750;
+    letter-spacing: -.7px;
+}
+
+.app-layout .module-workspace .security-level h2 > span {
+    color: #70998b;
+    font-size: 12px;
+}
+
+.app-layout .module-workspace .security-level p:last-child {
+    color: #72988b;
+    font-size: 12px;
+}
+
+.app-layout .module-workspace .security-level :is(select, button) {
+    min-height: 46px;
+    font-size: 13px;
+}
+
+.app-layout .module-workspace .level-settings summary {
+    color: #356e60;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.app-layout .module-workspace .pbip-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+}
+
+.app-layout .module-workspace .pbip-filter {
+    grid-template-columns: minmax(0, 1fr) minmax(145px, 190px) auto;
+    margin-bottom: 22px;
+    padding: 17px 18px;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    background: #f4f7fa;
+}
+
+.app-layout .module-workspace .pbip-filter label {
+    font-size: 12px;
+}
+
+.app-layout .module-workspace .pbip-layout .visit-decision {
+    padding: 25px;
+}
+
+.app-layout .module-workspace .visit-decision .visit-icon {
+    color: #26877b;
+}
+
+.app-layout .module-workspace .visit-count {
+    margin-top: 19px;
+}
+
+.app-layout .module-workspace .visit-count > strong {
+    color: var(--ink);
+    font-size: 34px;
+    font-weight: 750;
+    letter-spacing: -1px;
+    font-variant-numeric: tabular-nums;
+}
+
+.app-layout .module-workspace .visit-count > small {
+    color: #526676;
+    font-size: 12px;
+}
+
+.app-layout .module-workspace .visit-cards {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+    margin-top: 23px;
+}
+
+.app-layout .module-workspace .visit-card,
+.app-layout .module-workspace .visit-card:first-child {
+    min-width: 0;
+    padding: 17px;
+    border: 1px solid #e3ebef;
+    border-radius: 10px;
+    background: #f9fbfc;
+}
+
+.app-layout .module-workspace .visit-card-top {
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 9px;
+}
+
+.app-layout .module-workspace .visit-card b {
+    color: #526676;
+    font-size: 12px;
+}
+
+.app-layout .module-workspace .visit-card :is(.tag, .tag-warning) {
+    font-size: 11px;
+}
+
+.app-layout .module-workspace .visit-card .visit-vessel {
+    margin-top: 13px;
+    color: #122536;
+    font-size: 14px;
+    font-weight: 750;
+    overflow-wrap: anywhere;
+}
+
+.app-layout .module-workspace .visit-card small,
+.app-layout .module-workspace .visit-decision .decision-note {
+    color: #526676;
+    font-size: 12px;
+    line-height: 1.75;
+}
+
+.app-layout .module-workspace .visit-decision .decision-note {
+    margin-top: 20px;
+    padding-top: 17px;
+    border-top: 1px solid var(--line);
+}
+
+.app-layout .module-workspace .level-pill {
+    width: 29px;
+    height: 29px;
+    border: 1px solid #e0e8ed;
+    border-radius: 7px;
+    background: #f0f5f7;
+    color: #526676;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.app-layout .module-workspace .manifest-summary {
+    align-items: center;
+    padding: 17px 19px;
+    border-color: #d9e8e3;
+    background: #eff7f3;
+}
+
+.app-layout .module-workspace .manifest-summary b {
+    font-size: 13px;
+    font-weight: 750;
+}
+
+.app-layout .module-workspace .manifest-summary span {
+    color: #749084;
+    font-size: 12px;
+}
+
+.app-layout .module-workspace :is(.manifest-add, .manifest-confirm, .sequence-add) {
+    margin-top: 23px;
+    padding-top: 23px;
+    border-top-color: var(--line);
+}
+
+.app-layout .module-workspace .sequence-order {
+    width: 32px;
+    height: 32px;
+    border: 1px solid #d9eae5;
+    background: #eff8f5;
+    color: #2f8574;
+    font-size: 13px;
+}
+
+.app-layout .module-workspace .sequence-actions {
+    gap: 7px;
+}
+
+.app-layout .module-workspace .sequence-actions button {
+    min-height: 42px;
+    padding: 10px 12px;
+    font-size: 12px;
+}
+
+/* Inspecciones, bultos, selección de remolcadores y factura. */
+.app-layout .module-workspace :is(.inspection-choice, .tug-picker) {
+    border-color: #dce7e8;
+    border-radius: 10px;
+    background: #f7fafb;
+}
+
+.app-layout .module-workspace .inspection-choice {
+    padding: 18px;
+}
+
+.app-layout .module-workspace .damage-list {
+    gap: 16px;
+    margin-top: 18px;
+}
+
+.app-layout .module-workspace .damage-row {
+    padding: 17px;
+    border-color: var(--line);
+    border-radius: 10px;
+    background: #fafcfd;
+}
+
+.app-layout .module-workspace .damage-row legend {
+    color: #526676;
+    font-size: 12px;
+    font-weight: 750;
+}
+
+.app-layout .module-workspace .inspection-result {
+    padding: 19px 21px;
+    border-radius: 10px;
+    font-size: 14px;
+}
+
+.app-layout .module-workspace .inspection-result p {
+    font-size: 13px;
+}
+
+.app-layout .module-workspace .tug-picker {
+    padding: 19px;
+    gap: 13px;
+    background: #fff;
+}
+
+.app-layout .module-workspace .tug-picker label {
+    min-height: 70px;
+    padding: 15px;
+    border-color: var(--line);
+    background: #f8fbfc;
+    font-size: 13px;
+}
+
+.app-layout .module-workspace .tug-picker label:has(input:checked) {
+    border-color: #84b9ac;
+    background: #edf8f3;
+}
+
+.app-layout .module-workspace .tug-picker small {
+    font-size: 12px;
+}
+
+.app-layout .module-workspace .cfs-bulto {
+    margin: 0 0 16px;
+    padding: 18px;
+    border: 1px solid #e2eaf0;
+    border-radius: 10px;
+    background: #f8fbfc;
+}
+
+.app-layout .module-workspace .cargo-choice {
+    align-items: flex-start;
+    gap: 12px;
+    margin: 10px 0;
+    padding: 15px 17px;
+    border: 1px solid #e1e9ee;
+    border-radius: 9px;
+    background: #f9fbfc;
+    font-size: 13px;
+    line-height: 1.75;
+}
+
+.app-layout .module-workspace .cargo-choice:has(input:checked) {
+    border-color: #9dc9be;
+    background: #f0f8f5;
+}
+
+.app-layout .module-workspace .cargo-choice:has(input:disabled) {
+    background: #f8f9fa;
+    color: #83949e;
+}
+
+.app-layout .module-workspace .cargo-choice input {
+    flex-shrink: 0;
+    width: 17px;
+    min-height: 17px;
+    height: 17px;
+    margin: 3px 0 0;
+}
+
+.app-layout .module-workspace .cargo-choice small.muted {
+    margin: 4px 0 0;
+    font-size: 12px;
+}
+
+/* Archivos, reportes, precintos y mediciones de tiempo. */
+.app-layout .module-workspace .report-tools {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.app-layout .module-workspace .report-tools .grid-form {
+    gap: 6px 17px;
+}
+
+.app-layout .module-workspace .report-tools .inline-form {
+    margin-bottom: 20px;
+}
+
+.app-layout .module-workspace .report-signature code {
+    display: block;
+    margin-top: 9px;
+    padding: 14px;
+    border: 1px solid #e4ebef;
+    border-radius: 8px;
+    background: #f5f8fa;
+    color: #526676;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.app-layout .module-workspace .report-signature > a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 10px 16px;
+    border: 1px solid #cde3dd;
+    border-radius: 8px;
+    background: #edf7f4;
+    color: #247863;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.app-layout .module-workspace .ticket-preview {
+    padding: 25px;
+    border: 1px solid #dbe6eb;
+    border-radius: 11px;
+    background: #f6f9fb;
+    color: #294151;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.app-layout .module-workspace .seal-layout {
+    grid-template-columns: 255px minmax(0, 1fr);
+    gap: 32px;
+}
+
+.app-layout .module-workspace .qr-card {
+    gap: 12px;
+    padding: 20px;
+    border-color: var(--line);
+    border-radius: 11px;
+    background: #f6faf9;
+}
+
+.app-layout .module-workspace .qr-card b {
+    color: #2c5e53;
+    font-size: 15px;
+    font-weight: 750;
+}
+
+.app-layout .module-workspace .qr-content {
+    background: #f8fafb;
+    color: #526676;
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+.app-layout .module-workspace .tat-summary {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.app-layout .module-workspace .tat-summary > .form-card {
+    min-width: 0;
+    padding: 20px;
+    border: 1px solid #e1e9ee;
+    border-radius: 11px;
+    background: #f9fbfc;
+}
+
+.app-layout .module-workspace .tat-summary h3 {
+    margin: 0 0 20px;
+    color: #526676;
+    font-size: 12px;
+    font-weight: 650;
+    line-height: 1.7;
+}
+
+.app-layout .module-workspace .tat-summary p {
+    margin: 7px 0;
+    color: #526676;
+    font-size: 13px;
+}
+
+.app-layout .module-workspace .tat-summary p:first-of-type {
+    margin-bottom: 17px;
+}
+
+.app-layout .module-workspace .tat-summary p:first-of-type strong {
+    display: block;
+    margin-bottom: 5px;
+    color: var(--ink);
+    font-size: 32px;
+    font-weight: 750;
+    line-height: 1.15;
+    letter-spacing: -1.1px;
+    font-variant-numeric: tabular-nums;
+}
+
+.app-layout .module-workspace .tat-summary p strong {
+    color: #3a606c;
+    font-weight: 700;
+}
+
+.app-layout .module-workspace .tat-chart {
+    margin-top: 20px;
+    padding: 12px 0 0;
+    border: 1px solid #e5ecf0;
+    border-radius: 10px;
+    background: #fafcfd;
+    color: #a7bbc7;
+}
+
+.app-layout .module-workspace .tat-chart svg {
+    max-height: 265px;
+}
+
+.app-layout .module-workspace .tat-chart rect {
+    fill: #13867e;
+}
+
+.app-layout .module-workspace .tat-chart text {
+    fill: #526676;
+    font-family: var(--font-ui);
+    font-size: 12px;
+}
+
+.app-layout .module-workspace .tat-over {
+    color: #ae4e3e;
+}
+
+/* Adaptación al espacio real del contenido, con navegación lateral abierta. */
+@media (max-width: 1280px) {
+    .app-layout .module-workspace .viewer-layout {
+        grid-template-columns: minmax(0, 1fr) 235px;
+        gap: 14px;
+    }
+
+    .app-layout .module-workspace .viewer-panel {
+        padding: 16px;
+    }
+
+    .app-layout .module-workspace .viewer-3d {
+        height: 460px;
+    }
+
+    .app-layout .module-workspace .tat-summary {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .app-layout .module-workspace .report-tools {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .app-layout .module-workspace .visit-cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 1050px) {
+    .app-layout .module-workspace .viewer-layout {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .app-layout .module-workspace .viewer-3d {
+        height: 420px;
+    }
+
+    .app-layout .module-workspace .viewer-panel {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .app-layout .module-workspace .viewer-panel .record-detail {
+        grid-template-columns: minmax(120px, .6fr) minmax(0, 1fr);
+    }
+
+    .app-layout .module-workspace .viewer-panel .record-detail > :is(dt, dd) {
+        font-size: 13px;
+    }
+
+    .app-layout .module-workspace .marine-checks {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .app-layout .module-workspace .seal-layout {
+        grid-template-columns: 210px minmax(0, 1fr);
+        gap: 24px;
+    }
+
+    .app-layout .module-workspace .pbip-filter {
+        grid-template-columns: minmax(0, 1fr) 155px;
+    }
+
+    .app-layout .module-workspace .pbip-filter > button {
+        grid-column: 1 / -1;
+    }
+}
+
+@media (max-width: 760px) {
+    /* Las tablas de configuración sin contenedor se ajustan a la ficha. */
+    .app-layout .module-workspace section.form-card > table {
+        width: 100%;
+        min-width: 0;
+        max-width: 100%;
+        table-layout: fixed;
+    }
+
+    .app-layout .module-workspace section.form-card > table :is(th, td) {
+        padding: 11px 8px;
+        white-space: normal;
+        overflow-wrap: anywhere;
+        word-break: normal;
+    }
+
+    .app-layout .module-workspace section.form-card > table th {
+        font-size: 11px;
+        letter-spacing: .15px;
+    }
+
+    .app-layout .module-workspace section.form-card > table th:first-child {
+        width: 52%;
+    }
+
+    .app-layout .module-workspace section.form-card > table th:nth-child(2),
+    .app-layout .module-workspace section.form-card > table th:nth-child(3) {
+        width: 24%;
+    }
+
+    .app-layout .module-workspace :is(.page-heading, .page-intro) {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 17px;
+        margin-bottom: 22px;
+        padding: 21px 20px;
+    }
+
+    .app-layout .module-workspace :is(.page-heading, .page-intro) h1 {
+        font-size: 28px;
+        letter-spacing: -.9px;
+    }
+
+    .app-layout .module-workspace :is(.page-heading, .page-intro) .eyebrow {
+        font-size: 11px;
+        letter-spacing: 1px;
+    }
+
+    .app-layout .module-workspace :is(.page-heading .muted, .page-intro .lead) {
+        margin-top: 10px;
+        font-size: 13px;
+    }
+
+    .app-layout .module-workspace :is(.page-heading, .page-intro) > :is(a, form, .form-actions) {
+        max-width: 100%;
+    }
+
+    .app-layout .module-workspace .workflow-banner {
+        padding: 16px 17px;
+        margin: 18px 0 21px;
+    }
+
+    .app-layout .module-workspace :is(.operations-stats, .marine-checks) {
+        gap: 11px;
+        margin: 21px 0;
+    }
+
+    .app-layout .module-workspace .operations-stats {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .app-layout .module-workspace .operations-stats > article {
+        padding: 18px;
+    }
+
+    .app-layout .module-workspace .operations-stats > article:last-child:nth-child(odd) {
+        grid-column: 1 / -1;
+    }
+
+    .app-layout .module-workspace .operations-stats strong {
+        font-size: 31px;
+        margin: 11px 0 8px;
+    }
+
+    .app-layout .module-workspace .operations-stats .time-value {
+        font-size: 22px;
+    }
+
+    .app-layout .module-workspace .operations-stats article > span {
+        font-size: 12px;
+    }
+
+    .app-layout .module-workspace .operations-stats small {
+        font-size: 12px;
+    }
+
+    .app-layout .module-workspace .grid-form {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 4px;
+    }
+
+    .app-layout .module-workspace .grid-form > section {
+        margin-bottom: 18px;
+    }
+
+    .app-layout .module-workspace .grid-form > section:last-child {
+        margin-bottom: 0;
+    }
+
+    .app-layout .module-workspace .inline-form > label {
+        flex-basis: 100%;
+    }
+
+    .app-layout .module-workspace .inline-form > button {
+        flex: 1 1 130px;
+    }
+
+    .app-layout .module-workspace .form-actions {
+        gap: 10px;
+    }
+
+    .app-layout .module-workspace :is(.section-heading, .section-actions) {
+        align-items: flex-start;
+        gap: 17px;
+    }
+
+    .app-layout .module-workspace .yard-filters {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        width: 100%;
+        gap: 12px;
+    }
+
+    .app-layout .module-workspace .yard-filters label {
+        min-width: 0;
+    }
+
+    .app-layout .module-workspace .yard-filters > button {
+        grid-column: 1 / -1;
+    }
+
+    .app-layout .module-workspace .yard-scroll {
+        max-height: 585px;
+    }
+
+    .app-layout .module-workspace .yard-legend {
+        gap: 11px 16px;
+    }
+
+    .app-layout .module-workspace .yard-legend > span {
+        font-size: 12px;
+    }
+
+    .app-layout .module-workspace .coordinate-form {
+        gap: 13px;
+    }
+
+    .app-layout .module-workspace :is(.record-detail, section > dl:not([class])) {
+        grid-template-columns: minmax(88px, .6fr) minmax(0, 1fr);
+    }
+
+    .app-layout .module-workspace :is(.record-detail, section > dl:not([class])) > :is(dt, dd) {
+        font-size: 13px;
+    }
+
+    .app-layout .module-workspace .viewer-section {
+        padding: 18px;
+    }
+
+    .app-layout .module-workspace .viewer-3d {
+        height: 340px;
+        border-radius: 8px;
+    }
+
+    .app-layout .module-workspace .viewer-caption {
+        top: 10px;
+        left: 10px;
+        max-width: calc(100% - 20px);
+        font-size: 10px;
+    }
+
+    .app-layout .module-workspace .viewer-controls {
+        right: 9px;
+        bottom: 9px;
+        left: 9px;
+        gap: 5px;
+        max-width: calc(100% - 18px);
+        padding: 6px;
+        border-radius: 8px;
+    }
+
+    .app-layout .module-workspace .viewer-controls button {
+        min-width: 38px;
+        min-height: 38px;
+        padding: 8px 9px;
+        font-size: 11px;
+    }
+
+    .app-layout .module-workspace .viewer-3d.is-expanded {
+        inset: 10px;
+        height: calc(100dvh - 20px);
+        border-radius: 10px;
+    }
+
+    .app-layout .module-workspace .viewer-toolbar {
+        gap: 13px;
+        padding-bottom: 15px;
+    }
+
+    .app-layout .module-workspace .viewer-toolbar label {
+        justify-content: space-between;
+        width: 100%;
+    }
+
+    .app-layout .module-workspace .viewer-toolbar select {
+        flex: 1;
+        min-width: 0;
+        max-width: 210px;
+    }
+
+    .app-layout .module-workspace .viewer-note {
+        max-width: none;
+    }
+
+    .app-layout .module-workspace .bay-bars {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .app-layout .module-workspace :is(.stability-comparison, .demo-settings) {
+        padding: 17px 18px;
+    }
+
+    .app-layout .module-workspace .security-level {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .app-layout .module-workspace .protection-label {
+        gap: 13px;
+        align-items: flex-start;
+    }
+
+    .app-layout .module-workspace .protection-symbol {
+        width: 40px;
+        height: 40px;
+        border-radius: 10px;
+    }
+
+    .app-layout .module-workspace .security-level h2 {
+        font-size: 22px;
+    }
+
+    .app-layout .module-workspace .security-level h2 > span {
+        display: block;
+        margin: 5px 0 0;
+        font-size: 12px;
+    }
+
+    .app-layout .module-workspace .pbip-summary {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .app-layout .module-workspace .pbip-filter {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 14px;
+    }
+
+    .app-layout .module-workspace .pbip-layout .visit-decision {
+        padding: 20px;
+    }
+
+    .app-layout .module-workspace .visit-cards {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 12px;
+    }
+
+    .app-layout .module-workspace .visit-card-top {
+        flex-wrap: wrap;
+    }
+
+    .app-layout .module-workspace .tug-picker {
+        grid-template-columns: minmax(0, 1fr);
+        padding: 15px;
+    }
+
+    .app-layout .module-workspace .damage-row {
+        grid-template-columns: minmax(0, 1fr);
+        padding: 15px;
+    }
+
+    .app-layout .module-workspace .seal-layout {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 26px;
+    }
+
+    .app-layout .module-workspace .qr-card {
+        width: min(100%, 270px);
+        margin: 0 auto;
+    }
+
+    .app-layout .module-workspace .tat-summary {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 11px;
+    }
+
+    .app-layout .module-workspace .tat-summary > .form-card {
+        padding: 16px;
+    }
+
+    .app-layout .module-workspace .tat-summary h3 {
+        margin-bottom: 15px;
+        font-size: 12px;
+    }
+
+    .app-layout .module-workspace .tat-summary p {
+        font-size: 12px;
+    }
+
+    .app-layout .module-workspace .tat-summary p:first-of-type strong {
+        font-size: 30px;
+    }
+
+    .app-layout .module-workspace .ticket-preview {
+        padding: 18px;
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 420px) {
+    .app-layout .module-workspace .operations-stats.marine-depths,
+    .app-layout .module-workspace .stowage-stats {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .app-layout .module-workspace .tat-summary {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .app-layout .module-workspace .tat-summary > .form-card {
+        padding: 18px;
+    }
+
+    .app-layout .module-workspace .viewer-3d {
+        height: 310px;
+    }
+
+    .app-layout .module-workspace .viewer-panel .record-detail {
+        grid-template-columns: minmax(90px, .6fr) minmax(0, 1fr);
+    }
+
+    .app-layout .module-workspace .search-form {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 11px;
+    }
+
+    .app-layout .module-workspace .search-form button {
+        width: 100%;
+    }
+}
+
+/* La ampliación sólo ocupa la ventana en pantalla, sin superponerse al imprimir. */
+@media print {
+    .app-layout .module-workspace .viewer-3d.is-expanded {
+        position: relative;
+        inset: auto;
+        z-index: auto;
+        width: 100%;
+        height: 320px;
+        border-radius: 0;
+        box-shadow: none;
+        break-inside: avoid;
+    }
+}

@@ -1,0 +1,13 @@
+Verificación en navegador integrado - Gate y patio, 10/11/2026
+
+Entrada GATE-18E698D130: BHSU0000011, vehículo ficticio DEMO-01, carril 2, conductor de demostración.
+El detalle mostró 2026-11-10T12:45:36-05:00 y auditoría crear_gate con Demo · Administrador.
+Se asignó A-01-01-1: estado Ocupada, movimientos gate_entrada y patio_asignado visibles.
+Se movió a A-01-02-1: el origen quedó Libre y el destino mostró BHSU0000011.
+El historial del destino mostró patio_movido con responsable y fecha UTC.
+Se liberó A-01-02-1 y volvió a asignarse el mismo contenedor.
+La grilla final mostró 1 posición ocupada, 7.999 libres y 0 bloqueadas.
+Se comprobó 390 px sin desbordamiento de página. Se restauró escritorio.
+Se guardaron Web_Gate.png y Web_Patio.png y se dejó abierto /m02.
+
+No se registró una salida ni se omitió EIR o precinto. No se cambiaron cuentas, claves ni contraseñas.

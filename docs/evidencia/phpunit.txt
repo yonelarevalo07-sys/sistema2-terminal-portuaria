@@ -1,0 +1,6 @@
+Comando ejecutado: php -d disable_functions=is_readable herramientas/phpunit-sandbox.php --colors=never
+PHPUnit 11.5.57 · PHP 8.3.36
+Time: 00:21.720, Memory: 12.00 MB
+OK (258 tests, 660 assertions)
+
+Adaptador del sandbox Windows: evita el falso negativo de is_readable. PHPUnit y sus dependencias no se modificaron.

@@ -1,0 +1,5 @@
+<section class="error-page">
+<h1>Acceso denegado</h1>
+<p>No tiene permiso para ver esta página.</p>
+<p><a href="/">Volver al inicio</a></p>
+</section>

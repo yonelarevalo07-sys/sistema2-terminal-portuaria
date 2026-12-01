@@ -1,0 +1,6 @@
+API sin sesión: 303 a /login.
+POST Gate y Patio sin CSRF: 419, sin modificar datos.
+Rol demo1: Gate 200, Patio/API 200.
+Rol demo5: Gate 200, Patio/API 403.
+Rol demo3: Gate 403, Patio/API 200.
+API devuelve la ocupación real A-01-02-1 en JSON y excluye información del conductor.

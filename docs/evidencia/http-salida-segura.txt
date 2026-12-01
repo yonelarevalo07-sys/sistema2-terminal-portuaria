@@ -1,0 +1,6 @@
+QR SVG sin sesión: 303 a login.
+Rol demo1: EIR 200; Precintos y SVG 200.
+Los cuatro POST nuevos rechazan falta de CSRF con 419.
+Datos con arrays inválidos: 422; informe cerrado: 409; QR local con CSP; detalle muestra auditoría y retiro Gate.
+Rol demo5: EIR 403; Precintos y SVG 200.
+Rol demo9: EIR 200; Precintos y SVG 403.

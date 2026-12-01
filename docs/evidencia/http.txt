@@ -1,0 +1,10 @@
+GET / sin sesión: 303 → /login
+POST /login sin CSRF: 419
+Contraseña incorrecta: mensaje genérico visible
+Login correcto: 303; cookie tpbs_sesion con HttpOnly y SameSite=Strict (valor omitido)
+Portada: 200, muestra usuario y datos de demostración
+Administración: 200 para Administrador; POST sin CSRF: 419
+10 roles distintos del Administrador: menú sin administración, GET y POST directos /admin: 403
+Crear usuario: 303; XSS escapado y cambio registrado en auditoría
+Cambiar permiso: auditoría y actualización inmediata del menú de una sesión abierta
+POST /salir: 303, cookie expirada y portada vuelve a /login
